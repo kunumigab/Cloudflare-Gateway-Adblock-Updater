@@ -60,7 +60,7 @@ blocklists: List[Dict[str, str]] = [
     {
         "name": "OSID Small",
         "url": "https://small.oisd.nl/domainswild2",
-        "priority": 10000
+        "priority": 10000,
         "location_ids": ["Home-Router"]
     }
 ]
