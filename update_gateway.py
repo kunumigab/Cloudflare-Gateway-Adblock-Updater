@@ -58,8 +58,8 @@ session.headers.update(headers)
 # 10000+: Hagezi filters (ordered by importance)
 blocklists: List[Dict[str, str]] = [
     {
-        "name": "OSID Small",
-        "url": "https://small.oisd.nl/domainswild2",
+        "name": "OSID Big",
+        "url": "https://big.oisd.nl/domainswild2",
         "priority": 10000,
         "location_ids": ["Home-Router"]
     }
